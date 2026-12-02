@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "394634748487",
+    "project_id": "verbalcrud",
+    "storage_bucket": "verbalcrud.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:394634748487:android:0442ca86e8157753fe0762",
+        "android_client_info": {
+          "package_name": "com.example.verbal_crud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": ""
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
